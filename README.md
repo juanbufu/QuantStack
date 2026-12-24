@@ -63,7 +63,7 @@ non-executable proposals.
 Use Python 3.12 and [uv](https://docs.astral.sh/uv/).
 
 ```sh
-git clone https://github.com/XingjianTian/QuantStack.git
+git clone https://github.com/juanbufu/QuantStack.git
 cd QuantStack
 uv sync --frozen --all-extras
 uv run --no-env-file quant-stack validate-strategy strategies/examples/sma_cross/strategy_spec.yaml

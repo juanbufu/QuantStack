@@ -57,7 +57,7 @@ QuantStack 将市场数据合同、策略规范和 NautilusTrader 回测连接�
 使用 Python 3.12 和 [uv](https://docs.astral.sh/uv/)。
 
 ```sh
-git clone https://github.com/XingjianTian/QuantStack.git
+git clone https://github.com/juanbufu/QuantStack.git
 cd QuantStack
 uv sync --frozen --all-extras
 uv run --no-env-file quant-stack validate-strategy strategies/examples/sma_cross/strategy_spec.yaml
